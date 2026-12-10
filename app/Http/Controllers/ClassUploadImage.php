@@ -64,8 +64,8 @@ class ClassUploadImage extends Controller
             }
             if($idMember=='I')
             {
-                // Type Member Membership Spesial Kampung Natal
-                return 'img/template-spesial-kampung-natal.png';
+                // Type Member Membership Spesial Kampung Natal / Special High Season Nataru
+                return 'img/template-spesial-high-season-nataru.png';
             }
             if($idMember=='J')
             {
