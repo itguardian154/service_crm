@@ -693,7 +693,7 @@ class ClassUploadImage extends Controller
 
             $image2->fit(840, 1090);
             $image1->insert($image2, 'top-left', 130, 430);
-            $image1->insert($image3, 'bottom-left', 1130, 450); //kanan kiri // naik turun
+            $image1->insert($image3, 'bottom-left', 1140, 460); //kanan kiri // naik turun
 
             $id_member = $idMember;
             $name = $userProfile->name;
@@ -703,7 +703,7 @@ class ClassUploadImage extends Controller
             $expired_date = $date->format('j M Y');
 
             // id Member
-            $image1->text($id_member, 1090, 900, function ($font) {
+            $image1->text($id_member, 1090, 910, function ($font) {
                 $font->file(public_path('alright-sans-bold.ttf'));
                 $font->size(125);
                 $font->color('#ffffff');
@@ -711,7 +711,7 @@ class ClassUploadImage extends Controller
                 $font->valign('top');
             });
 
-            $image1->text($name, 1090, 550, function ($font) {
+            $image1->text($name, 1050, 550, function ($font) {
                 $font->file(public_path('alright-sans-black.ttf'));
                 $font->size(125);
                 $font->color('#ffffff');
@@ -728,7 +728,7 @@ class ClassUploadImage extends Controller
                 $font->valign('top');
             });
 
-            $image1->text($expired_date, 450, 1720, function ($font) {
+            $image1->text($expired_date, 430, 1770, function ($font) {
                 $font->file(public_path('alright-sans-black.ttf'));
                 $font->size(100);
                 $font->color('#ffffff');
