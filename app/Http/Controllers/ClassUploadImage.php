@@ -771,7 +771,7 @@ class ClassUploadImage extends Controller
 
             $image2->fit(840, 1090);
             $image1->insert($image2, 'top-left', 130, 430);
-            $image1->insert($image3, 'bottom-left', 1130, 475); //kanan kiri // naik turun
+            $image1->insert($image3, 'bottom-left', 1130, 460); //kanan kiri // naik turun
 
             $id_member = $idMember;
             $name = $userProfile->name;
